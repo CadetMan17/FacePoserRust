@@ -1,1 +1,1 @@
-Github Addon and Modules are included
+Github Addon & Modules & Rust Source Code are included
