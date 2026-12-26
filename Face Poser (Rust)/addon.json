@@ -1,0 +1,10 @@
+{
+  "title": "Face Poser (Rust)",
+  "type": "tool",
+  "tags": ["build", "realism"],
+  "ignore": [
+    "*.md",
+    "*.bat",
+    "rust_module/*"
+  ]
+}
